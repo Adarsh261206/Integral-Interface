@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://integralinterface.co.in/sitemap.xml
